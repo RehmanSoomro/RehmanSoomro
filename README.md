@@ -1,4 +1,4 @@
-# 💫 Hi, I'm Rehman:
+# 💫 Hi, I'm Rehman
 A Computer Science undergraduate student, self-motivated to learn within creative and structured environments, particularly dealing in various fronts of technology and Cyber Security. Deep knowledge in C Language and Java, troubleshooting and solving technical problems as an avenue of growth for further learning.<br><br>
 
 
